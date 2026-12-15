@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { PortfolioHero } from "./PortfolioHero";
 import { PortfolioContent, type PortfolioSection } from "./PortfolioContent";
+import { HomeWork } from "./HomeWork";
 
 const sections: { id: PortfolioSection; label: string }[] = [
   { id: "story", label: "Story" },
@@ -67,6 +68,7 @@ export function PortfolioExperience() {
 
   return <>
     <PortfolioHero onNavigate={openSection} />
+    <HomeWork onNavigate={openSection} />
     <dialog ref={dialog} className="portfolio-dialog" aria-labelledby="section-title" onClose={close}>
       <header className="section-toolbar">
         <button type="button" onClick={() => dialog.current?.close()} className="section-brand">Xayrillo Ne’matov</button>

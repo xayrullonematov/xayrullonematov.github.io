@@ -19,7 +19,10 @@ support. The older exhibition rules below apply only to the retained exhibition
 components, not to the active homepage. Components live in `src/components/ui`
 via the existing `@/*` alias; global styles live in `src/app/globals.css`.
 
-The landing view shows only the hero. The portrait fills a true circular crop
+The landing view shows the hero, kept compact, followed directly by the
+HomeWork block (2026-12-15): the two verified projects (Hamma, Autotestlar) with
+their real links, and a quick-proof row that repeats facts already in Story.
+Visitors see real work without opening a dialog. The portrait fills a true circular crop
 without a yellow surround. Story (including admissions), Projects, Small wins,
 and Contact are opened explicitly in a native modal dialog; preserve Escape,
 focus restoration, and background scroll locking.

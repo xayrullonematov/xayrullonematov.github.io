@@ -88,7 +88,7 @@ export const MinimalistHero = ({
           )}
         </header>
 
-        <div className="relative grid w-full max-w-7xl flex-1 grid-cols-1 items-center gap-8 py-12 lg:grid-cols-[0.8fr_1.1fr_1fr] lg:gap-4 lg:py-20">
+        <div className="relative grid w-full max-w-7xl flex-1 grid-cols-1 items-center gap-6 py-8 lg:grid-cols-[0.8fr_1.1fr_1fr] lg:gap-4 lg:py-6">
           <motion.div initial={false} whileInView={{ opacity: 1, y: 0 }}
             className="hero-enter hero-enter-copy relative z-20 order-3 text-center lg:order-1 lg:text-left">
             <p className="mx-auto max-w-xs text-base leading-relaxed text-foreground/80 lg:mx-0">{mainText}</p>
@@ -100,7 +100,7 @@ export const MinimalistHero = ({
           </motion.div>
 
           <div className="hero-enter hero-enter-portrait relative order-2 flex min-w-0 items-center justify-center py-6">
-            <div className="portrait-orbit aspect-square w-full max-w-[280px] shrink-0 sm:max-w-[340px] lg:max-w-[420px]">
+            <div className="portrait-orbit aspect-square w-full max-w-[240px] shrink-0 sm:max-w-[300px] lg:max-w-[340px]">
             <div className="h-full w-full overflow-hidden rounded-full bg-[#24211e] shadow-2xl">
             {imageFailed ? (
               <div role="img" aria-label={imageAlt}
