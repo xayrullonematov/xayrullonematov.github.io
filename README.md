@@ -1,7 +1,7 @@
 # Xayrillo Ne’matov — Portfolio
 
 Editorial personal portfolio with a reusable MinimalistHero, personal stories,
-a swipeable university admissions gallery, authentic project logos, and contact links.
+a swipeable collection of university admissions stories, authentic project logos, and contact links.
 
 ## Stack
 
@@ -27,8 +27,8 @@ required in production; `next start` is not used for static exports.
 - `src/components/ui/minimalist-hero.tsx`: reusable hero
 - `src/components/ui/demo.tsx`: stock-image usage example (not published as a route)
 - `src/components/sections/PortfolioHero.tsx`: real portfolio props
-- `src/components/sections/PortfolioContent.tsx`: stories, gallery, projects, results
-- `public/portfolio/`: portrait, logos, and acceptance letters
+- `src/components/sections/PortfolioContent.tsx`: stories, admissions, projects, results
+- `public/portfolio/`: portrait and project logos
 - `components.json`: shadcn configuration
 
 The `@/*` alias maps to `src/*`; reusable UI components belong in
