@@ -332,3 +332,41 @@ body{background:radial-gradient(circle at 82% 8%,#29231f 0,transparent 24rem),va
   .practice .wins-header { align-items:flex-start; }
   .portfolio-content .admissions { padding-top:40px; }
 }
+
+/* Home: real work and quick proof directly under the hero, no click needed. */
+.home-work { background:#141311; padding:28px 24px 72px; }
+.home-work-wrap { width:100%; max-width:80rem; margin:0 auto; }
+.home-work-head { display:flex; align-items:flex-end; justify-content:space-between; gap:16px 32px; flex-wrap:wrap; margin-bottom:24px; }
+.home-work-head h2 { margin:0; font-size:clamp(28px,3.2vw,44px); font-weight:800; line-height:1.05; letter-spacing:-.05em; }
+.home-work-more { display:flex; gap:24px; }
+.home-work-more button { min-height:44px; font-size:14px; color:#a99f95; border-bottom:1px solid #62564c; transition:color .2s,border-color .2s; }
+.home-work-more button:hover,.home-work-more button:focus-visible { color:#eee7de; border-color:var(--accent); }
+.home-work-list { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.home-work-card { display:grid; grid-template-columns:132px minmax(0,1fr); gap:24px; align-items:start; padding:24px; background:#1a1816; border:1px solid #403a35; border-radius:12px; transition:border-color .25s; }
+.home-work-card:hover,.home-work-card:focus-within { border-color:#716052; }
+.home-work-logo { position:relative; display:block; width:132px; height:132px; overflow:hidden; border-radius:10px; background:#211f1c; border:1px solid #403a35; }
+.home-work-logo img { display:block; width:100%; height:100%; object-fit:contain; padding:18px; }
+.home-work-logo.wheel-logo-auto img { position:absolute; width:auto; max-width:none; height:212%; left:50%; top:-50%; transform:translateX(-50%); padding:0; }
+.home-work-category { display:block; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#a99f95; }
+.home-work-copy h3 { margin:8px 0 10px; font-size:clamp(24px,2.2vw,30px); font-weight:800; letter-spacing:-.04em; line-height:1.1; }
+.home-work-copy p { margin:0; color:#b8afa6; font-size:15px; line-height:1.7; }
+.home-work-actions { display:flex; flex-wrap:wrap; align-items:center; gap:4px 24px; }
+.home-work-actions .project-link { gap:8px; margin-top:16px; }
+.home-work-actions .project-evidence { margin-top:16px; }
+.home-proof { list-style:none; margin:28px 0 0; padding:20px 0 0; border-top:1px solid #403a35; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px 24px; }
+.home-proof li { display:flex; align-items:baseline; gap:12px; }
+.home-proof strong { color:var(--accent); font-size:clamp(28px,2.6vw,38px); font-weight:800; letter-spacing:-.05em; line-height:1; }
+.home-proof span { color:#a99f95; font-size:13px; line-height:1.4; }
+@media(min-width:640px) { .home-work { padding-inline:32px; } }
+@media(min-width:768px) { .home-work { padding-inline:48px; } }
+@media(max-width:900px) {
+  .home-work-list { grid-template-columns:1fr; }
+  .home-proof { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:560px) {
+  .home-work { padding:24px 24px 56px; }
+  .home-work-card { grid-template-columns:1fr; gap:18px; padding:20px; }
+  .home-work-logo { width:96px; height:96px; }
+  .home-work-logo img { padding:12px; }
+  .home-proof li { flex-direction:column; gap:6px; }
+}

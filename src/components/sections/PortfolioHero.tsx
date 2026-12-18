@@ -7,6 +7,7 @@ export function PortfolioHero({ onNavigate }: { onNavigate?: (href: string) => v
   return (
     <MinimalistHero
       onNavigate={onNavigate}
+      className="min-h-0"
       logoText="Xayrillo Ne’matov"
       navLinks={[
         { label: "STORY", href: "#story" },

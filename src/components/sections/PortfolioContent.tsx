@@ -5,7 +5,7 @@ import { SmallWins } from "./SmallWins";
 import { ContactSection } from "./ContactSection";
 import { WorksWheel, type WorksWheelItem } from "@/components/ui/works-wheel";
 
-const projects: WorksWheelItem[] = [
+export const projects: WorksWheelItem[] = [
   { title: "Hamma", image: "/portfolio/hamma-transparent.png", logoClassName: "wheel-logo-hamma", href: "https://github.com/xayrullonematov/hamma/releases/tag/v1.2.0", category: "01 · Server tools, on your device", description: "An SSH and SFTP client for connecting to servers, working in a terminal, and moving files. Hamma brings these tasks into one app, with an optional AI assistant for server work.", noteLabel: "Available now", note: "Version 1.2.0 has downloads for Android, Windows, and Linux. The source is public; newer work on the main branch is separate from this release.", actionLabel: "View the release", evidenceHref: "https://github.com/xayrullonematov/hamma", evidenceLabel: "Explore the source" },
   { title: "Autotestlar.uz", image: "/portfolio/autotestlar-logo.webp", logoClassName: "wheel-logo-auto", href: "https://autotestlar.uz/prava-test/demo", category: "02 · Practice before the driving exam", description: "A web platform for practising Uzbekistan’s driving-theory questions. The public demo lets a learner begin with 20 questions and a 20-minute timer, without creating an account.", noteLabel: "Available now", note: "A free browser demo, plus a public library of question tickets. Learners can try the exam before deciding whether to create an account.", actionLabel: "Try the 20-question demo", evidenceHref: "https://autotestlar.uz/prava-test/tickets", evidenceLabel: "Browse the question tickets" },
 ];

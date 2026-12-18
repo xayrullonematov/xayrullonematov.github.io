@@ -22,7 +22,8 @@ required in production; `next start` is not used for static exports.
 ## Active source
 
 - `src/app/page.tsx`: page composition
-- `src/components/sections/PortfolioExperience.tsx`: hero-only landing and on-demand section dialogs
+- `src/components/sections/PortfolioExperience.tsx`: landing (hero + work) and on-demand section dialogs
+- `src/components/sections/HomeWork.tsx`: projects and quick proof shown directly under the hero
 - `src/app/globals.css`: Tailwind tokens and editorial styles
 - `src/components/ui/minimalist-hero.tsx`: reusable hero
 - `src/components/ui/demo.tsx`: stock-image usage example (not published as a route)
